@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Your dark-mode guide to upcoming 2027 movies, web series, and trending films from 2026.">
+  <title>Moviefly — Upcoming movies and series</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500;1,6..96,600&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#welcome" aria-label="Moviefly home"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h6M4 20h8M6 28h6"/><path d="m15 10 21 10-21 10z" fill="currentColor" stroke="none"/></svg></span><span>Moviefly<small>MOVIE DISCOVERY</small></span></a>
+      <div class="nav-label">DISCOVER</div>
+      <nav class="main-nav">
+        <a href="#welcome" data-page="welcome" class="nav-link active"><span class="nav-icon">⌂</span>Welcome</a>
+        <a href="#bollywood" data-page="bollywood" class="nav-link"><span class="nav-icon">✦</span>Bollywood <span class="nav-count">18</span></a>
+        <a href="#hollywood" data-page="hollywood" class="nav-link"><span class="nav-icon">◉</span>Hollywood <span class="nav-count">14</span></a>
+        <a href="#webseries" data-page="webseries" class="nav-link"><span class="nav-icon">▣</span>Web series <span class="nav-count">12</span></a>
+        
+      </nav>
+      
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <a class="mobile-brand" href="#welcome" aria-label="Moviefly home"><span class="mobile-brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h6M4 20h8M6 28h6"/><path d="m15 10 21 10-21 10z" fill="currentColor" stroke="none"/></svg></span><span>Moviefly</span></a>
+        <nav class="top-navigation" aria-label="Main navigation"><a class="top-nav-link active" href="#welcome" data-page="welcome">Home</a><a class="top-nav-link" href="#bollywood" data-page="bollywood">Bollywood</a><a class="top-nav-link" href="#hollywood" data-page="hollywood">Hollywood</a><a class="top-nav-link" href="#webseries" data-page="webseries">Web series</a></nav>
+        <div class="top-actions"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search movies..." aria-label="Search titles and genres"><kbd>/</kbd></label><a class="header-cta" href="#hollywood">2027 releases <span>↗</span></a><button class="icon-button" id="themeButton" aria-label="Toggle accent theme" title="Change accent color">◐</button></div>
+      </header>
+      <section class="page active welcome-page" id="page-welcome" aria-labelledby="welcomeHeroTitle">
+        <div class="cinema-hero">
+          <div class="cinema-hero-art"><img id="welcomeHeroImage" alt="Featured trending movie artwork"><div class="cinema-art-vignette"></div></div>
+          <div class="cinema-hero-shade"></div>
+          <div class="cinema-hero-copy"><h1 id="welcomeHeroTitle">The Odyssey</h1><div class="cinema-date-line">RELEASE DATE <span id="welcomeHeroDate">JULY 17, 2026</span></div></div>
+          <div class="cinema-hero-bottom"><div class="hero-arrow-controls"><button id="heroPrev" class="slide-arrow" type="button" aria-label="Previous featured movie">‹</button><button id="heroNext" class="slide-arrow" type="button" aria-label="Next featured movie">›</button></div><div class="hero-center-controls"><span id="welcomeSlideIndex">01 / 06</span><div id="heroSlideDots" class="hero-slide-dots" aria-label="Choose featured movie"></div></div><div id="heroSlideThumbs" class="hero-thumbnails" aria-label="Featured movie slides"></div></div>
+        </div>        <section class="section-block latest-section" id="latestMovies"><div class="section-heading"><div><div class="eyebrow"><span class="live-dot"></span> THE MOVIES EVERYONE IS TALKING ABOUT</div><h2>Trending <span class="accent">Now</span></h2><p class="section-subtitle">Popular picks and the movies everyone is talking about.</p></div></div><div id="latestMoviesGrid" class="movie-grid latest-movie-grid"></div></section>
+        <section class="welcome-quicklinks" aria-label="Browse movie collections"><div><span class="eyebrow">YOUR WATCHLIST STARTS HERE</span><strong>Pick a world to step into.</strong></div><a href="#bollywood">Bollywood <span>↗</span></a><a href="#hollywood">Hollywood <span>↗</span></a><a href="#webseries">Web series <span>↗</span></a><a href="#latestMovies">Trending Now <span>↗</span></a></section>
+        <section class="genre-strip"><div class="genre-head"><div class="eyebrow">PICK YOUR MOOD</div><h2>What are you <em>feeling?</em></h2></div><button data-genre="Action">ACTION <span>↗</span></button><button data-genre="Drama">DRAMA <span>↗</span></button><button data-genre="Animation">ANIMATION <span>↗</span></button><button data-genre="Sci-Fi">SCI-FI <span>↗</span></button></section>
+      </section>
+      <section class="page" id="page-bollywood"><div class="page-banner bolly-banner"><div><div class="eyebrow"><span class="live-dot"></span> INDIA / HINDI CINEMA</div><h1>Bollywood<br><em>calling.</em></h1><p>Big emotions, bold worlds, and the stories lighting up the big screen in 2027.</p></div><div class="banner-art bolly-art"><span>हिंदी<br>सिनेमा</span><b>01 / 27</b></div></div><div class="section-heading listing-head"><div><div class="eyebrow">THE RELEASE CALENDAR</div><h2>2027 <span class="accent">lineup</span></h2></div><span class="result-count" data-count="bollywood"></span></div><div class="filter-row"><div class="filter-chips" data-filter="bollywood"><button class="chip selected" data-month="all">All dates</button><button class="chip" data-month="jan">Jan – Mar</button><button class="chip" data-month="apr">Apr – Jun</button><button class="chip" data-month="jul">Jul – Sep</button><button class="chip" data-month="oct">Oct – Dec</button></div><span class="date-note">Release dates may change</span></div><div class="movie-grid" id="bollywoodGrid"></div></section>
+      <section class="page" id="page-hollywood"><div class="page-banner hollywood-banner"><div><div class="eyebrow"><span class="live-dot"></span> THE WORLD / ENGLISH CINEMA</div><h1>Hollywood<br><em>ahead.</em></h1><p>New worlds, beloved characters, and big-screen events worth circling on the calendar.</p></div><div class="banner-art hollywood-art"><span>COMING<br>SOON</span><b>02 / 27</b></div></div><div class="section-heading listing-head"><div><div class="eyebrow">THE RELEASE CALENDAR</div><h2>2027 <span class="accent">lineup</span></h2></div><span class="result-count" data-count="hollywood"></span></div><div class="filter-row"><div class="filter-chips" data-filter="hollywood"><button class="chip selected" data-month="all">All dates</button><button class="chip" data-month="jan">Jan – Mar</button><button class="chip" data-month="apr">Apr – Jun</button><button class="chip" data-month="jul">Jul – Sep</button><button class="chip" data-month="oct">Oct – Dec</button></div><span class="date-note">Release dates may change</span></div><div class="movie-grid" id="hollywoodGrid"></div></section>
+      <section class="page" id="page-webseries"><div class="page-banner series-banner"><div><div class="eyebrow"><span class="live-dot"></span> THE NEXT EPISODE</div><h1>Series to<br><em>stay in for.</em></h1><p>Fresh seasons and new worlds to stream, whenever you’re ready for one more episode.</p></div><div class="banner-art series-art"><span>PLAY<br>NEXT</span><b>03 / 27</b></div></div><div class="section-heading listing-head"><div><div class="eyebrow">STREAMING WATCHLIST</div><h2>Web series <span class="accent">for 2027</span></h2></div><span class="result-count" data-count="webseries"></span></div><div class="filter-row"><div class="filter-chips" data-filter="webseries"><button class="chip selected" data-month="all">All dates</button><button class="chip" data-month="jan">Jan – Mar</button><button class="chip" data-month="apr">Apr – Jun</button><button class="chip" data-month="jul">Jul – Sep</button><button class="chip" data-month="oct">Oct – Dec</button></div><span class="date-note">Streaming dates may change</span></div><div class="movie-grid" id="webseriesGrid"></div></section>
+      <footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-link-group"><strong>EXPLORE</strong><a href="#welcome">Welcome</a><a href="#bollywood">Bollywood</a><a href="#hollywood">Hollywood</a></div>
+    <div class="footer-link-group"><strong>MORE TO WATCH</strong><a href="#webseries">Web series</a><a href="#latestMovies">Trending Now</a><a href="#hollywood">2027 releases</a></div>
+    <div class="footer-note"><span class="footer-note-kicker">A NOTE FOR MOVIE FANS</span><p>Release dates and streaming plans can change. Check back as the watchlist grows.</p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2027 MOVIEFLY</span><span>MADE FOR THE LOVE OF MOVIES</span><a href="#welcome">BACK TO TOP ↑</a></div>
+</footer>
+    </main>
+  </div><div class="movie-dialog" id="movieDialog" aria-hidden="true" hidden>
+  <div class="movie-dialog-backdrop" data-close-movie></div>
+  <section class="movie-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle" tabindex="-1">
+    <button class="movie-dialog-close" id="detailClose" type="button" aria-label="Close movie details">×</button>
+    <div class="detail-layout">
+      <div class="detail-poster"><img id="detailPoster" alt="Movie poster"></div>
+      <div class="detail-main">
+        <div class="detail-kicker" id="detailKicker"></div><h2 id="detailTitle"></h2><p class="detail-synopsis" id="detailSynopsis"></p>
+        <div class="detail-facts"><div><small>RELEASE DATE</small><strong id="detailDate"></strong></div><div><small>RATING</small><strong id="detailRating"></strong></div><div><small>GENRE</small><strong id="detailGenre"></strong></div></div>
+        <div class="detail-actions"><a id="detailTrailer" href="#" target="_blank" rel="noopener noreferrer">Watch trailer on YouTube <span>↗</span></a><a id="detailWatch" href="https://t.me/CoCoFlix_App" target="_blank" rel="noopener noreferrer">Open on CoCoFlix <span>↗</span></a><a id="detailMore" href="#" target="_blank" rel="noopener noreferrer">Full cast and ratings <span>↗</span></a></div>
+        <section class="cast-section"><div class="cast-heading"><h3>Cast</h3><span id="castNote"></span></div><div id="detailCastGrid" class="cast-grid"></div></section>
+      </div>
+    </div>
+  </section>
+</div><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
